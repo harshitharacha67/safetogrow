@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Safe to Grow</title>
+<meta name="description" content="Farmer-designed drought insurance and a Safe-to-Grow loan score, in Telugu, Hindi and English.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Safe to Grow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" aria-live="off"><div id="boot" style="font:16px/1.5 system-ui,sans-serif;color:#0d2a1f;text-align:center;padding:40vh 24px 0">Safe to Grow…</div></div>
+<script>
+(function(){
+  function show(msg){
+    var b=document.getElementById('boot'); if(!b) return;
+    b.style.paddingTop='20vh';
+    b.innerHTML='<b style="font-size:20px;color:#0b7a53">Safe to Grow could not start</b><p>Please update <b>Android System WebView</b> and <b>Google Chrome</b> from the Play Store, then open the app again.</p><p style="font-size:12px;color:#5b7469;word-break:break-word">'+String(msg).replace(/</g,'&lt;')+'<br>'+navigator.userAgent.replace(/</g,'&lt;')+'</p>';
+  }
+  window.__bootErr=null;
+  window.addEventListener('error',function(e){window.__bootErr=(e.message||'error')+' @ '+(e.filename||'')+':'+(e.lineno||'');});
+  window.addEventListener('unhandledrejection',function(e){window.__bootErr='Promise: '+(e.reason&&e.reason.message||e.reason);});
+  setTimeout(function(){ if(document.getElementById('boot')) show(window.__bootErr||'The app did not load.'); },6000);
+})();
+</script>
+<div id="sheet" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>Safe to Grow needs JavaScript turned on.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

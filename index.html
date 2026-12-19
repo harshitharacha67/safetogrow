@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Safe to Grow</title>
+<meta name="claude:search" content="Safe to Grow is a working prototype of a voice-first farmer app for drought insurance and safe farm loans, in English, Hindi and Telugu, set in Narayanpet, Telangana with real NASA satellite rainfall. Farmers mark the bad years they remember, design their own rainfall cover, see a green, amber or red loan-safety score, get loan-ready, replay real monsoons and repay the bank straight from their UPI app. It includes Mitra, a spoken farm helper that answers 20 common farmer questions, a working keypad-phone voice line, a two-farmer comparison, a village pool and an insurer dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#home" aria-label="Safe to Grow home">
+        <span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V15" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16 18c-6 0-9-4-9-10 6 0 9 4 9 10Z" fill="#fff" opacity=".85"/><path d="M16 15c0-6 3-10 9-10 0 6-3 10-9 10Z" fill="#fff"/></svg></span>
+        <span>Safe to Grow</span>
+      </a>
+      <nav class="nav scroll" id="nav" aria-label="Sections"></nav>
+      <div class="lang" role="group" aria-label="Language" id="lang"></div>
+    </div>
+    <div id="helperbar"></div>
+  </div>
+</header>
+<main id="main" tabindex="-1"><p class="wrap loading">Loading Safe to Grow…</p></main>
+<footer class="foot" id="foot"></footer>
+<button class="askbtn" id="askbtn" type="button" hidden></button>
+<aside class="ask" id="ask" aria-label="Mitra"></aside>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
