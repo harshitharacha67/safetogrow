@@ -11,7 +11,6 @@ Hackathon problem statement 07 · based on the IRI Columbia video *Insurance and
 |---|---|
 | `/` (root) | The website: farmer app, two farmers, basic-phone simulator, village view and insurer view |
 | `app/` | The installable farmer app (PWA) with sign-in and two-factor authentication |
-| `mobile/` | The Android and iPhone project (Capacitor) that wraps `app/` |
 | `docs/` | One-page abstract and the tech stack and architecture document |
 
 ## How it works
@@ -36,11 +35,3 @@ The prototype has no backend: the model runs on the phone, so it works on weak v
 ## Run it locally
 
 https://safeetogrow.vercel.app
-
-## Build the Android app
-
-Needs Node.js 22+, JDK 21 and the Android SDK.
-
-```bash
-cd mobile && npm install && npm run sync && cd android && ./gradlew assembleDebug
-```
